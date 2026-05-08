@@ -3,7 +3,7 @@
 SoundShield is a free, open-source educational DNS/privacy guide for reducing known music ad and tracker requests using device-level or network-level DNS settings.
 
 ## What it does
-
+  Spotify ad block DNS guide for Android, iPhone, Windows, Mac, router, Pi-hole and AdGuard.
 - Shows a simple browser reachability test for known ad/tracker domains.
 - Detects the visitor's device type from the browser user agent.
 - Provides device-specific DNS setup steps for Android, iPhone, Windows, Mac, Alexa, and routers.
